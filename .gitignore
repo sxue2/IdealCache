@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+outputs/
+*.png
+*.mp4
+!assets/**
+.DS_Store

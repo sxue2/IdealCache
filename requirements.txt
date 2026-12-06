@@ -1,0 +1,10 @@
+# Install a CUDA build of PyTorch first: https://pytorch.org/get-started/locally/
+torch>=2.4
+diffusers==0.35.2      # tested version; the patched forward follows its transformer signatures
+transformers>=4.51
+accelerate
+pillow
+numpy
+imageio                # video export
+imageio-ffmpeg
+networkx               # tools/calculate_mean_graph_and_shortest_path.py
