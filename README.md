@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <div align="center">
 
 # IdealCache: Rethinking Cache Scheduling in Diffusion Transformers via Ideal Trajectories
@@ -47,14 +46,14 @@ IdealCache anchors caching on **ideal trajectories** built from target results. 
 
 **Offline, once per model and budget**
 
-1. **Reference trajectory.** Noise the target result $x_0^*$ to every timestep along the straight path $x_t^* = (1-t)\,x_0^* + t\,\epsilon$.
-2. **Edge weights.** Run one full pass at step $t$, then reuse that cache down to step $k$. The distance between where the cached rollout lands and $x_k^*$ is the weight $w(k \to t)$.
-3. **Mean graph.** Average the weights over $R$ runs into a DAG over $M = 50$ candidate timesteps.
-4. **Shortest path.** Dynamic programming picks the minimum-weight path through exactly $B$ nodes, which is the schedule.
+1. **Reference trajectory.** Noise the target result $`x_0^*`$ to every timestep along the straight path $`x_t^* = (1-t)\,x_0^* + t\,\epsilon`$.
+2. **Edge weights.** Run one full pass at step $`t`$, then reuse that cache down to step $`k`$. The distance between where the cached rollout lands and $`x_k^*`$ is the weight $`w(k \to t)`$.
+3. **Mean graph.** Average the weights over $`R`$ runs into a DAG over $`M = 50`$ candidate timesteps.
+4. **Shortest path.** Dynamic programming picks the minimum-weight path through exactly $`B`$ nodes, which is the schedule.
 
-**Online, every generation.** The transformer runs in full only at the $B$ selected steps. At every other step it adds the residual cached at the most recent full pass. There is no training and no change to the model.
+**Online, every generation.** The transformer runs in full only at the $`B`$ selected steps. At every other step it adds the residual cached at the most recent full pass. There is no training and no change to the model.
 
-**One prompt is enough.** A schedule built from a single prompt ($R = 1$, about 80 s for a 50-node graph) transfers to the whole dataset and performs almost the same as a 1000-run mean graph (paper Table 5).
+**One prompt is enough.** A schedule built from a single prompt ($`R = 1`$, about 80 s for a 50-node graph) transfers to the whole dataset and performs almost the same as a 1000-run mean graph (paper Table 5).
 
 ## Results
 
@@ -151,7 +150,7 @@ The three scripts share the small `idealcache/` package. All schedules are in [`
 ## Installation
 
 ```bash
-git clone <this-repo-url> IdealCache
+git clone https://github.com/sxue2/IdealCache.git
 cd IdealCache
 pip install -r requirements.txt
 ```
@@ -251,7 +250,3 @@ If you find IdealCache useful, please cite:
 ## Contact
 
 Shang Xue (shangxue.sdu@gmail.com), Li Zhu (lizhu2@alumni.cmu.edu), Ping Chen (redcping@gmail.com)
-=======
-# IdealCache
-IdealCache: Rethinking Cache Scheduling in Diffusion Transformers via Ideal Trajectories
->>>>>>> db3a81da81f909d3a35667a371db5e69c4ef414c
