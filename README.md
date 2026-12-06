@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # IdealCache: Rethinking Cache Scheduling in Diffusion Transformers via Ideal Trajectories
@@ -250,3 +251,7 @@ If you find IdealCache useful, please cite:
 ## Contact
 
 Shang Xue (shangxue.sdu@gmail.com), Li Zhu (lizhu2@alumni.cmu.edu), Ping Chen (redcping@gmail.com)
+=======
+# IdealCache
+IdealCache: Rethinking Cache Scheduling in Diffusion Transformers via Ideal Trajectories
+>>>>>>> db3a81da81f909d3a35667a371db5e69c4ef414c
