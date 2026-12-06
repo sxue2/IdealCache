@@ -228,7 +228,7 @@ IdealCache/
 
 ## Acknowledgement
 
-This repository builds on [Diffusers](https://github.com/huggingface/diffusers), [Qwen-Image](https://github.com/QwenLM/Qwen-Image) and [HunyuanVideo](https://github.com/Tencent/HunyuanVideo). The residual-caching forward in the scripts is adapted from [LeMiCa](https://github.com/UnicomAI/LeMiCa), which builds on [TeaCache](https://github.com/ali-vilab/TeaCache); IdealCache replaces the step schedule. The k-node shortest-path routine follows CoTj. We thank the authors for releasing their code.
+This repository builds on [Diffusers](https://github.com/huggingface/diffusers), [Qwen-Image](https://github.com/QwenLM/Qwen-Image) and [HunyuanVideo](https://github.com/Tencent/HunyuanVideo). The k-node shortest-path routine follows CoTj. We thank the authors for releasing their code.
 
 ## License
 
