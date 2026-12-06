@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-=======
-
->>>>>>> 21b17b0d804455fd8b90e181681404d32a20688b
 <div align="center">
 
 # IdealCache: Rethinking Cache Scheduling in Diffusion Transformers via Ideal Trajectories
